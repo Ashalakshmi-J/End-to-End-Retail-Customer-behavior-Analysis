@@ -4,7 +4,8 @@ An end-to-end data analytics portfolio project simulating a real-world corporate
 
 ## 📊 Executive Dashboard Preview
 
-![Retail Customer Behavior Dashboard](dashboard(2).png)
+<img width="607" height="337" alt="dashboard (2)" src="https://github.com/user-attachments/assets/c1f21a57-96b6-493a-8549-0808c092baf5" />
+
 
 ## 🛠️ Tech Stack & Pipeline Architecture
 1. **Data Cleaning & Feature Engineering (Python):** `Pandas`, `SQLAlchemy`, `PyMySQL` (Jupyter Notebook)
